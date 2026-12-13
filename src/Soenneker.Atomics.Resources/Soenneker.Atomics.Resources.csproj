@@ -40,7 +40,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Atomics.ValueResources" Version="11.0.7" />
+        <PackageReference Include="Soenneker.Atomics.ValueResources" Version="11.0.8" />
     </ItemGroup>
 
     <ItemGroup>
